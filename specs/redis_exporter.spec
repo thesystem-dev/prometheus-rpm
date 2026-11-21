@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           redis_exporter
-Version:        1.97.0
+Version:        1.98.0
 Release:        1%{?dist}
 Summary:        Prometheus exporter for Redis metrics
 
@@ -11,10 +11,10 @@ URL:            https://github.com/oliver006/redis_exporter
 
 %ifarch aarch64
 %global exporter_arch arm64
-%global exporter_sha e49655203d1035aebef7acef7f08117288c33c3e43acf5c8f491c8eed20f199b
+%global exporter_sha e5a8b9a31d6c9ea672b88889a31f3e453b8e4ed6cb511646af352d905b610295
 %else
 %global exporter_arch amd64
-%global exporter_sha 492b849dfb359b619115b8f4d122eb59d1d8e666e366fbdeb9b5848732551557
+%global exporter_sha b7bc4d0199bc824f63015353562cf02f5849bff26657289bfd5727827a869119
 %endif
 
 Source0: https://github.com/oliver006/redis_exporter/releases/download/v%{version}/redis_exporter-v%{version}.linux-%{exporter_arch}.tar.gz#/%{exporter_sha}
@@ -78,6 +78,9 @@ EOF
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Sat Nov 21 2026 James Wilson <packages@thesystem.dev> - 1.98.0-1
+- Rebase to upstream version 1.98.0
+
 * Wed Nov 04 2026 James Wilson <packages@thesystem.dev> - 1.97.0-1
 - Rebase to upstream version 1.97.0
 
