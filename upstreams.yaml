@@ -371,8 +371,8 @@ projects:
       asset_pattern: ^redis_exporter-v(?P<version>[^/]+)\.linux-(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: b7bc4d0199bc824f63015353562cf02f5849bff26657289bfd5727827a869119
-        linux-arm64: e5a8b9a31d6c9ea672b88889a31f3e453b8e4ed6cb511646af352d905b610295
+        linux-amd64: 93c7949cb06ea7075cb3b67a8c60937848063d0c9f2ab0521857e44720735ac7
+        linux-arm64: 3b6959d384781caa83e2d434d867d4b9251ae0bdccb13098aadb7b3ce26669fe
     packaging:
       rpm_name: redis_exporter
       architectures:
