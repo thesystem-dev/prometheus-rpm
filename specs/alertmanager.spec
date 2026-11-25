@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           alertmanager
-Version:        0.35.0
+Version:        0.35.1
 Release:        1%{?dist}
 Summary:        Prometheus Alertmanager
 
@@ -11,10 +11,10 @@ URL:            https://prometheus.io/
 
 %ifarch aarch64
 %global am_arch arm64
-%global am_sha b7a8a69f849c6f837348b05476195862152f9de8eae338eb36ab29801d341654
+%global am_sha 780c75de6941bcb31f2663679d190c9b62a714f5de5fb1e449213b4240e1279c
 %else
 %global am_arch amd64
-%global am_sha 6c7752a903c40c8a749e0b29df9240437e4fbb8228068d0af8807377db32addd
+%global am_sha 626bb9ae4486e14044705a6d6a0394f2ad8e3bf40df918f18f15b3d3775aa069
 %endif
 
 Source0: https://github.com/prometheus/alertmanager/releases/download/v%{version}/alertmanager-%{version}.linux-%{am_arch}.tar.gz#/%{am_sha}
@@ -106,6 +106,9 @@ fi
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Tue Nov 24 2026 James Wilson <packages@thesystem.dev> - 0.35.1-1
+- Rebase to upstream version 0.35.1
+
 * Mon Nov 09 2026 James Wilson <packages@thesystem.dev> - 0.35.0-1
 - Rebase to upstream version 0.35.0
 

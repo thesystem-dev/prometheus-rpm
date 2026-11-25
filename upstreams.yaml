@@ -83,8 +83,8 @@ projects:
       asset_pattern: ^alertmanager-(?P<version>[^/]+)\.linux-(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: 6c7752a903c40c8a749e0b29df9240437e4fbb8228068d0af8807377db32addd
-        linux-arm64: b7a8a69f849c6f837348b05476195862152f9de8eae338eb36ab29801d341654
+        linux-amd64: 626bb9ae4486e14044705a6d6a0394f2ad8e3bf40df918f18f15b3d3775aa069
+        linux-arm64: 780c75de6941bcb31f2663679d190c9b62a714f5de5fb1e449213b4240e1279c
     packaging:
       rpm_name: alertmanager
       architectures:
@@ -173,8 +173,8 @@ projects:
       asset_pattern: ^ping_exporter_(?P<version>[^_]+)_linux_(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux_amd64: 6ed4a687a7bc54e2e3fc1f2e24d0c93b1642e57b609fb351f9fb474d923dbf0c
-        linux_arm64: 1dbf2bbd8bada7732578f51735d03d5a207de748ac03affe8f1be010c8ffe988
+        linux_amd64: f10eeeedd8f15f052b0caf25fc88a4e1fc26354662e4a73b5fbac6b09cd253b9
+        linux_arm64: 6fabc1c65b36df77bad943833c64b57872d7c4b8a16fbf2439f95cf0c8990113
     packaging:
       rpm_name: ping_exporter
       architectures:

@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           ping_exporter
-Version:        1.3.1
+Version:        1.3.2
 Release:        1%{?dist}
 Summary:        Prometheus exporter for ICMP ping metrics
 
@@ -11,10 +11,10 @@ URL:            https://github.com/czerwonk/ping_exporter
 
 %ifarch aarch64
 %global exporter_arch arm64
-%global exporter_sha 1dbf2bbd8bada7732578f51735d03d5a207de748ac03affe8f1be010c8ffe988
+%global exporter_sha 6fabc1c65b36df77bad943833c64b57872d7c4b8a16fbf2439f95cf0c8990113
 %else
 %global exporter_arch amd64
-%global exporter_sha 6ed4a687a7bc54e2e3fc1f2e24d0c93b1642e57b609fb351f9fb474d923dbf0c
+%global exporter_sha f10eeeedd8f15f052b0caf25fc88a4e1fc26354662e4a73b5fbac6b09cd253b9
 %endif
 
 Source0: https://github.com/czerwonk/ping_exporter/releases/download/v%{version}/ping_exporter_%{version}_linux_%{exporter_arch}.tar.gz#/%{exporter_sha}
@@ -79,6 +79,9 @@ EOF
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Tue Nov 24 2026 James Wilson <packages@thesystem.dev> - 1.3.2-1
+- Rebase to upstream version 1.3.2
+
 * Thu Oct 22 2026 James Wilson <packages@thesystem.dev> - 1.3.1-1
 - Rebase to upstream version 1.3.1
 
