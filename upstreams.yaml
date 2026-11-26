@@ -25,12 +25,12 @@ projects:
       project_url: https://prometheus.io/docs/introduction/release-cycle/
     releases:
       type: github-releases
-      series: '3.5'
+      series: '3.13'
       asset_pattern: ^prometheus-(?P<version>[^/]+)\.linux-(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: 64d0beab873272b861a91df41668bc852c7e2e5b23f75c16059fb15b5630c577
-        linux-arm64: b4676dba3271deea2a92a3e85ac31cde67be707fdff54c5dbf48c9f2ecac5085
+        linux-amd64: 0388822ace519c5a3a8ef556a541ce1b536e21d872f82deded465bd27a5a0699
+        linux-arm64: e705357ffa5b3189e98bf145d044364d75dd994470c706a07731292932b2ee0f
     packaging:
       rpm_name: prometheus-lts
       architectures:
