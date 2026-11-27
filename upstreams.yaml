@@ -281,8 +281,8 @@ projects:
       asset_pattern: ^bird_exporter_(?P<version>[^_]+)_linux_(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux_amd64: 6f5bf69cf025b032cd6445b6916924ac58b6d257a2b997a90f0f62d6aef8eb8e
-        linux_arm64: f77a272da695405ddfd88a2ba62fc3e62a7cfee345f30fe513d7183982535f66
+        linux_amd64: 3b0420473e63ab0518193d3bebe351c11dc36081fd0c584b38d9f4e9ae9bfc1e
+        linux_arm64: ceb46b30146481922cbc417217909c66a6cef20a45d15276919449e4e28a76fc
     packaging:
       rpm_name: bird_exporter
       architectures:
@@ -443,8 +443,8 @@ projects:
       asset_pattern: ^mongodb_exporter-(?P<version>[^/]+)\.linux-(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: 84e5c8145f4e78df2915f5aa8f3ccddbfd1b817d6a29db5a27525bb68b4095b4
-        linux-arm64: 79cb0d5137cc439d9ad385fe23667273d4f9c5a960c33141ed99b85e28172552
+        linux-amd64: 82c6b65725495c28893f2df32e85ad99e9060b4abad283f35c16fa2f31a9dcd8
+        linux-arm64: 1dcdb21af6c964253ad08f01a686fa93ac9417f59d2fa0de75b8117c979b93f3
     packaging:
       rpm_name: mongodb_exporter
       architectures:
@@ -621,8 +621,8 @@ projects:
       asset_pattern: ^restic-repo-exporter_(?P<version>[^_]+)_linux_(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: ee75aefad9b30322fe847be24e1c10a198ccdf06d22561952621294fdb4096c6
-        linux-arm64: 6d34b05b7e1dd6a4a7644dbaf05237adc8ec95f74f891a04df56aad34fcb0970
+        linux-amd64: 4c91cbbf202fa60d94ca64a884e2aad81304304fa4101e4db832257fc14b1cb3
+        linux-arm64: 9533c949099944e2c38d4518372b74cb8b2ac8dda473fe895213426d68029968
     packaging:
       rpm_name: restic_repo_exporter
       architectures:

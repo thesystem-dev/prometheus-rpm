@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           mongodb_exporter
-Version:        0.54.0
+Version:        0.55.0
 Release:        1%{?dist}
 Summary:        Prometheus exporter for MongoDB metrics
 
@@ -11,10 +11,10 @@ URL:            https://github.com/percona/mongodb_exporter
 
 %ifarch aarch64
 %global exporter_arch arm64
-%global exporter_sha 79cb0d5137cc439d9ad385fe23667273d4f9c5a960c33141ed99b85e28172552
+%global exporter_sha 1dcdb21af6c964253ad08f01a686fa93ac9417f59d2fa0de75b8117c979b93f3
 %else
 %global exporter_arch amd64
-%global exporter_sha 84e5c8145f4e78df2915f5aa8f3ccddbfd1b817d6a29db5a27525bb68b4095b4
+%global exporter_sha 82c6b65725495c28893f2df32e85ad99e9060b4abad283f35c16fa2f31a9dcd8
 %endif
 
 Source0: https://github.com/percona/mongodb_exporter/releases/download/v%{version}/mongodb_exporter-%{version}.linux-%{exporter_arch}.tar.gz#/%{exporter_sha}
@@ -78,6 +78,9 @@ EOF
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Thu Nov 26 2026 James Wilson <packages@thesystem.dev> - 0.55.0-1
+- Rebase to upstream version 0.55.0
+
 * Thu Oct 22 2026 James Wilson <packages@thesystem.dev> - 0.54.0-1
 - Rebase to upstream version 0.54.0
 

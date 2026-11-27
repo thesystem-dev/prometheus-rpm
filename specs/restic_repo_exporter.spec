@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           restic_repo_exporter
-Version:        0.0.20
+Version:        0.0.21
 Release:        1%{?dist}
 Summary:        Prometheus exporter for Restic repositories
 
@@ -11,10 +11,10 @@ URL:            https://github.com/Worty/restic-repo-exporter
 
 %ifarch aarch64
 %global exporter_arch arm64
-%global exporter_sha 6d34b05b7e1dd6a4a7644dbaf05237adc8ec95f74f891a04df56aad34fcb0970
+%global exporter_sha 9533c949099944e2c38d4518372b74cb8b2ac8dda473fe895213426d68029968
 %else
 %global exporter_arch amd64
-%global exporter_sha ee75aefad9b30322fe847be24e1c10a198ccdf06d22561952621294fdb4096c6
+%global exporter_sha 4c91cbbf202fa60d94ca64a884e2aad81304304fa4101e4db832257fc14b1cb3
 %endif
 
 Source0: https://github.com/Worty/restic-repo-exporter/releases/download/v%{version}/restic-repo-exporter_%{version}_linux_%{exporter_arch}.tar.gz#/%{exporter_sha}
@@ -89,6 +89,9 @@ getent passwd restic_repo_exporter >/dev/null 2>&1 || useradd -r -g restic_repo_
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Thu Nov 26 2026 James Wilson <packages@thesystem.dev> - 0.0.21-1
+- Rebase to upstream version 0.0.21
+
 * Fri Nov 20 2026 James Wilson <packages@thesystem.dev> - 0.0.20-1
 - Rebase to upstream version 0.0.20
 
