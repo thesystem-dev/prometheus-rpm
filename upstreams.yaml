@@ -425,8 +425,8 @@ projects:
       asset_pattern: ^kafka_exporter-(?P<version>[^/]+)\.linux-(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: 6a14dd10709d627d7be29a4b98fae8bb888761c7da54410e72bef8cdaf906e86
-        linux-arm64: 4f5f0341cd5345d863b3017eb9bc143f653c43a7b37cd2bc5a6a4b028ef61c45
+        linux-amd64: 4993aeeeec4626b8460621d32b221d7d5247c570f1943ebb1e66dcb90645dff7
+        linux-arm64: 7607a7a4c7280e86d380858f4158e24777d56707981cb677fc28ac5d8620d864
     packaging:
       rpm_name: kafka_exporter
       architectures:
@@ -675,8 +675,8 @@ projects:
       asset_pattern: ^sql_exporter-(?P<version>[^/]+)\.linux-(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: e6b7b08f48ccd4a30256e163c620810bf06c6d75d1aa21d83417b260ea3fac76
-        linux-arm64: af0bedbd24d4eeca0cce7a5520f97f762abd03e783d0a1d2f84c320ead932a30
+        linux-amd64: de10ce02775b3dc8e208840a0dc8d6d87774d6562ecf19aa03663c2616058c03
+        linux-arm64: 02ac210669845ea7253ac5eb0f90c4ab8c430ff6668d4ac2fa38f02c4204a691
     packaging:
       rpm_name: sql_exporter
       architectures:

@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           kafka_exporter
-Version:        1.11.0
+Version:        1.12.0
 Release:        1%{?dist}
 Summary:        Prometheus exporter for Kafka brokers
 
@@ -11,10 +11,10 @@ URL:            https://github.com/danielqsj/kafka_exporter
 
 %ifarch aarch64
 %global exporter_arch arm64
-%global exporter_sha 4f5f0341cd5345d863b3017eb9bc143f653c43a7b37cd2bc5a6a4b028ef61c45
+%global exporter_sha 7607a7a4c7280e86d380858f4158e24777d56707981cb677fc28ac5d8620d864
 %else
 %global exporter_arch amd64
-%global exporter_sha 6a14dd10709d627d7be29a4b98fae8bb888761c7da54410e72bef8cdaf906e86
+%global exporter_sha 4993aeeeec4626b8460621d32b221d7d5247c570f1943ebb1e66dcb90645dff7
 %endif
 
 Source0: https://github.com/danielqsj/kafka_exporter/releases/download/v%{version}/kafka_exporter-%{version}.linux-%{exporter_arch}.tar.gz#/%{exporter_sha}
@@ -78,6 +78,9 @@ EOF
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Fri Dec 04 2026 James Wilson <packages@thesystem.dev> - 1.12.0-1
+- Rebase to upstream version 1.12.0
+
 * Fri Oct 23 2026 James Wilson <packages@thesystem.dev> - 1.11.0-1
 - Rebase to upstream version 1.11.0
 

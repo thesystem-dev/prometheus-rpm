@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           sql_exporter
-Version:        0.24.14
+Version:        0.25.0
 Release:        1%{?dist}
 Summary:        Configuration-driven SQL metrics exporter
 
@@ -11,10 +11,10 @@ URL:            https://github.com/burningalchemist/sql_exporter
 
 %ifarch aarch64
 %global exporter_arch arm64
-%global exporter_sha af0bedbd24d4eeca0cce7a5520f97f762abd03e783d0a1d2f84c320ead932a30
+%global exporter_sha 02ac210669845ea7253ac5eb0f90c4ab8c430ff6668d4ac2fa38f02c4204a691
 %else
 %global exporter_arch amd64
-%global exporter_sha e6b7b08f48ccd4a30256e163c620810bf06c6d75d1aa21d83417b260ea3fac76
+%global exporter_sha de10ce02775b3dc8e208840a0dc8d6d87774d6562ecf19aa03663c2616058c03
 %endif
 
 Source0: https://github.com/burningalchemist/sql_exporter/releases/download/%{version}/sql_exporter-%{version}.linux-%{exporter_arch}.tar.gz#/%{exporter_sha}
@@ -90,6 +90,9 @@ EOF
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Fri Dec 04 2026 James Wilson <packages@thesystem.dev> - 0.25.0-1
+- Rebase to upstream version 0.25.0
+
 * Mon Nov 16 2026 James Wilson <packages@thesystem.dev> - 0.24.14-1
 - Rebase to upstream version 0.24.14
 
