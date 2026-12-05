@@ -119,8 +119,8 @@ projects:
       asset_pattern: ^nginx-prometheus-exporter_(?P<version>[^_]+)_linux_(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux_amd64: 3a0dd1ea6db57cd360544d0aed38df4adabcfeb31e931dc481d535c66f92641d
-        linux_arm64: a0b1a5f5bba09483bd2e04c759c1a75fffe46ca72c0314ee2bb925d1742ff23b
+        linux_amd64: 93a8b31804cc0c4984d261bfd763765f11bf1651a5c03d3e9b0328228dd4430c
+        linux_arm64: 9a4ca1d0d56ba10eb755916c5fe80bbce26f47912b3f4dfeb5f12016ba792d7c
     packaging:
       rpm_name: nginx_exporter
       architectures:

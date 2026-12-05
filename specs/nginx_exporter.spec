@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           nginx_exporter
-Version:        1.5.3
+Version:        1.5.4
 Release:        1%{?dist}
 Summary:        Prometheus exporter for NGINX
 
@@ -11,10 +11,10 @@ URL:            https://github.com/nginxinc/nginx-prometheus-exporter
 
 %ifarch aarch64
 %global go_arch arm64
-%global go_sha a0b1a5f5bba09483bd2e04c759c1a75fffe46ca72c0314ee2bb925d1742ff23b
+%global go_sha 9a4ca1d0d56ba10eb755916c5fe80bbce26f47912b3f4dfeb5f12016ba792d7c
 %else
 %global go_arch amd64
-%global go_sha 3a0dd1ea6db57cd360544d0aed38df4adabcfeb31e931dc481d535c66f92641d
+%global go_sha 93a8b31804cc0c4984d261bfd763765f11bf1651a5c03d3e9b0328228dd4430c
 %endif
 
 Source0: https://github.com/nginxinc/nginx-prometheus-exporter/releases/download/v%{version}/nginx-prometheus-exporter_%{version}_linux_%{go_arch}.tar.gz#/%{go_sha}
@@ -76,6 +76,9 @@ fi
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Sat Dec 05 2026 James Wilson <packages@thesystem.dev> - 1.5.4-1
+- Rebase to upstream version 1.5.4
+
 * Sat Aug 15 2026 James Wilson <packages@thesystem.dev> - 1.5.3-1
 - Rebase to upstream version 1.5.3
 
