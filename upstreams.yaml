@@ -317,8 +317,8 @@ projects:
       asset_pattern: ^blackbox_exporter-(?P<version>[^/]+)\.linux-(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: b82b81839e6317e84fdd367f46d7ddd3b773fa09cbe2e3d5633a59171d741e76
-        linux-arm64: c597b0d442c02c0f2c8f691cbc7784216c786fada28f300c7b914e1f94523834
+        linux-amd64: 91a606bba48670aa51ec451180758c9ceaf64beacfc4fc7b717b74a25338845c
+        linux-arm64: ce1ded666c258996aa6370aa30425206d1bac49ee8da9d3b93f80f21a60b2311
     packaging:
       rpm_name: blackbox_exporter
       architectures:

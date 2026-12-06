@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           blackbox_exporter
-Version:        0.29.1
+Version:        0.30.0
 Release:        1%{?dist}
 Summary:        Prometheus blackbox prober
 
@@ -11,10 +11,10 @@ URL:            https://github.com/prometheus/blackbox_exporter
 
 %ifarch aarch64
 %global exporter_arch arm64
-%global exporter_sha c597b0d442c02c0f2c8f691cbc7784216c786fada28f300c7b914e1f94523834
+%global exporter_sha ce1ded666c258996aa6370aa30425206d1bac49ee8da9d3b93f80f21a60b2311
 %else
 %global exporter_arch amd64
-%global exporter_sha b82b81839e6317e84fdd367f46d7ddd3b773fa09cbe2e3d5633a59171d741e76
+%global exporter_sha 91a606bba48670aa51ec451180758c9ceaf64beacfc4fc7b717b74a25338845c
 %endif
 
 Source0: https://github.com/prometheus/blackbox_exporter/releases/download/v%{version}/blackbox_exporter-%{version}.linux-%{exporter_arch}.tar.gz#/%{exporter_sha}
@@ -83,6 +83,9 @@ EOF
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Sun Dec 06 2026 James Wilson <packages@thesystem.dev> - 0.30.0-1
+- Rebase to upstream version 0.30.0
+
 * Thu Oct 22 2026 James Wilson <packages@thesystem.dev> - 0.29.1-1
 - Rebase to upstream version 0.29.1
 
