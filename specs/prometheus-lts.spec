@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           prometheus-lts
-Version:        3.13.6
+Version:        3.13.7
 Release:        1%{?dist}
 Summary:        Prometheus monitoring system and time series database (LTS)
 
@@ -11,10 +11,10 @@ URL:            https://prometheus.io/
 
 %ifarch aarch64
 %global prom_arch arm64
-%global prom_sha a7e2f34954168058fc467c2312a5cf4a740152a0728ad845b2eaaa53decb3c7a
+%global prom_sha ae7a89897e666e98ccf7ebd92fad605a62d49123529d18ac1106fcdc326bbe92
 %else
 %global prom_arch amd64
-%global prom_sha 19b5624e7a7af7459131b8187264e2bc9a00babc5400b556c73134307985e7af
+%global prom_sha 69b8fa6c5edd912da5f5ad1d8a89520c325cd859a0838b30bf98621e593dac89
 %endif
 
 %global prom_srcdir prometheus-%{version}.linux-%{prom_arch}
@@ -117,6 +117,9 @@ fi
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Thu Dec 10 2026 James Wilson <packages@thesystem.dev> - 3.13.7-1
+- Rebase to upstream version 3.13.7
+
 * Thu Dec 03 2026 James Wilson <packages@thesystem.dev> - 3.13.6-1
 - Rebase to upstream version 3.13.6
 
