@@ -10,8 +10,8 @@ projects:
       asset_pattern: ^prometheus-(?P<version>[^/]+)\.linux-(amd64|arm64)\.tar\.gz$
       version_from: tag
       checksums:
-        linux-amd64: 68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
-        linux-arm64: fd8571b8162f4020232d886f17340bcf92e1722985ae3b4c1d096157826c0fbe
+        linux-amd64: 9a73a05033c76ccec9dba2285eabdd897d347186908fa79417356f915fdb9427
+        linux-arm64: 149efa3659ecb9b656f49ed1c3f6527e5d069730a0f7f54e072afa8f2377ae04
     packaging:
       rpm_name: prometheus
       architectures:

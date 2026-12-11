@@ -2,7 +2,7 @@
 
 This repository provides Prometheus and exporter RPM packages for Enterprise Linux systems. It tracks upstream releases, verifies release artefacts and publishes repositories of signed RPMs.
 
-The project started to meet our own packaging requirements during a period of limited activity in the long-running [lest/prometheus-rpm](https://github.com/lest/prometheus-rpm/) project.
+Having benefited from the long-running [lest/prometheus-rpm](https://github.com/lest/prometheus-rpm/) project over the years, we started this independent project to meet our own packaging needs during a period of limited updates, and decided to share the resulting work with the wider community.
 
 ---
 
@@ -47,6 +47,7 @@ Build, signing and repository metadata helpers are implemented. Publishing remai
 - [`docs/build-and-stage.md`](docs/build-and-stage.md) - covers running `docker compose`, invoking `scripts/build.sh`, and staging artefacts for signing.
 - [`docs/signing.md`](docs/signing.md) - covers exporting GPG keys, running `scripts/sign-rpms.sh`, and verifying signed artefacts.
 - [`docs/publishing.md`](docs/publishing.md) - describes creating repository metadata, syncing to remote hosts, and making packages available to consumers.
+- [`docs/public-repository.md`](docs/public-repository.md) - explains the architecture of our public RPM repository.
 
 ## Non-Goals
 

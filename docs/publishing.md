@@ -113,6 +113,8 @@ Adjust the destination path to match your web server or file-share layout. The `
 
 For object storage or CDN-backed publishing, make sure upload/delete behaviour preserves retained `repodata/` files for the same window. CDN cache invalidation for `repodata/repomd.xml` is a separate concern; retained metadata protects clients and proxies that still use an older `repomd.xml`.
 
+If you automate publication, use the same generated `runtime/repo/` tree for the upload.
+
 ## 5. Publish the GPG public key
 
 Export the ASCII-armoured signing key (if you have not already) and upload it alongside the repo:
@@ -150,8 +152,8 @@ Verify that `repodata/repomd.xml` is accessible via the browser or `curl`.
 
 ## 8. Consumer configuration
 
-Direct users to [`docs/quickstart.md`](quickstart.md) for instructions on installing the repository package or configuring the repository manually.
+Use the [Quickstart](quickstart.md) as a template for your users' DNF setup, with your own repository URL and signing key.
 
-## 9. Future automation
+## 9. Public repository architecture
 
-The current workflow relies on manual `rsync`/`scp`. When you are ready to automate publishing (for example, via CI or Cloudflare R2), hook into the same `runtime/repo/` output and reuse the steps above.
+See [Public repository architecture](public-repository.md) for how we host and serve our published packages.

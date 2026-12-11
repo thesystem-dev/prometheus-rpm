@@ -2,7 +2,7 @@
 %global _missing_build_ids_terminate_build 0
 
 Name:           prometheus
-Version:        3.16.0
+Version:        3.17.0
 Release:        1%{?dist}
 Summary:        Prometheus monitoring system and time series database
 
@@ -11,10 +11,10 @@ URL:            https://prometheus.io/
 
 %ifarch aarch64
 %global prom_arch arm64
-%global prom_sha fd8571b8162f4020232d886f17340bcf92e1722985ae3b4c1d096157826c0fbe
+%global prom_sha 149efa3659ecb9b656f49ed1c3f6527e5d069730a0f7f54e072afa8f2377ae04
 %else
 %global prom_arch amd64
-%global prom_sha 68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
+%global prom_sha 9a73a05033c76ccec9dba2285eabdd897d347186908fa79417356f915fdb9427
 %endif
 
 Source0: https://github.com/prometheus/prometheus/releases/download/v%{version}/prometheus-%{version}.linux-%{prom_arch}.tar.gz#/%{prom_sha}
@@ -111,6 +111,9 @@ fi
 %license %{_licensedir}/%{name}/NOTICE
 
 %changelog
+* Fri Dec 11 2026 James Wilson <packages@thesystem.dev> - 3.17.0-1
+- Rebase to upstream version 3.17.0
+
 * Thu Nov 05 2026 James Wilson <packages@thesystem.dev> - 3.16.0-1
 - Rebase to upstream version 3.16.0
 
